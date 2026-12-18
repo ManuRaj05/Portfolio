@@ -1,3 +1,4 @@
+import Portrait from './Portrait'
 import Contact from './Contact'
 import Credentials,{CertificateLink} from './Credentials'
 import {BriefcaseBusiness,GraduationCap} from 'lucide-react'
@@ -57,7 +58,7 @@ function App(){
  <div className="hero"><div><small>● Open to work</small><h1>Manu Raj U A<span>.</span></h1>
  <strong>DevOps & Cloud</strong>
  <p>I build and automate cloud infrastructure, CI/CD pipelines and containerized applications using AWS, Azure, Docker, Kubernetes and Terraform.</p>
- <div className="flex flex-wrap items-center gap-7"><a className="cta" href="#Projects">View projects <ArrowDown size={19}/></a><Social/></div></div><div className="portrait"><img src="./manu.jpg" alt="Manu Raj U A"/></div></div>
+ <div className="flex flex-wrap items-center gap-7"><a className="cta" href="#Projects">View projects <ArrowDown size={19}/></a><Social/></div></div><div className="portrait"><Portrait/></div></div>
  <section id="About"><small>01 / About me</small><h2>From code to deployment</h2>
  <p>I’m Manu Raj, an Information Technology graduate from Kumaraguru College of Technology with a strong interest in DevOps, cloud infrastructure and automation.</p>
  <p>Through my projects, I’ve built CI/CD pipelines, provisioned cloud infrastructure using Terraform, automated deployments with Ansible and implemented Kubernetes-based GitOps workflows using Helm and Argo CD.</p>

@@ -1,0 +1,10 @@
+.photo-play{position:absolute;inset:2% 10.5% 7%;border-radius:28px;cursor:pointer;background:transparent;padding:0;border:0}
+.portrait .photo-play img{inset:0;width:100%;height:100%}
+.photo-play:focus-visible{outline:3px solid white;outline-offset:5px}
+.photo-film{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;background:transparent;overflow:hidden}
+.photo-film::backdrop{background:transparent}
+.photo-film canvas{display:block;width:100%;height:100%}.photo-film video{position:absolute;width:1px;height:1px;top:0;opacity:0}
+.photo-film button{position:absolute;top:calc(12px + env(safe-area-inset-top));right:14px;width:44px;height:44px;font:28px/1 Arial;color:white;background:#111a;border:1px solid #ffffff60;border-radius:50%;cursor:pointer}
+html:has(.photo-film[open]){overflow:hidden}
+@media (prefers-reduced-motion:no-preference){.photo-film[open]{animation:film-in .18s ease-out}}
+@keyframes film-in{from{opacity:0}to{opacity:1}}
