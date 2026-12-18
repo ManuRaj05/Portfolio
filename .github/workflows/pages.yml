@@ -1,0 +1,31 @@
+name: Portfolio
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency: pages
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment: github-pages
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Prepare resume
+        run: |
+          if ! python3 resume.py --check-only; then
+            sudo apt-get update
+            sudo apt-get install -y libreoffice-writer fonts-crosextra-carlito
+          fi
+      - run: python3 resume.py
+      - run: npm ci && npm run build
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+      - uses: actions/deploy-pages@v4

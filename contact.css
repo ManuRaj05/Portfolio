@@ -1,0 +1,24 @@
+#Contact{padding-bottom:28px}
+.reach{margin:24px 0 36px;padding:clamp(24px,4vw,60px);display:grid;grid-template-columns:1.35fr 1fr;align-items:center;gap:7%;border-radius:24px;border:1px solid #51321f;background:radial-gradient(ellipse at 0% 110%,#b4450040,transparent 58%),radial-gradient(#ffffff0c 1px,transparent 1px) 0 0/18px 18px,#121214}
+.availability{font:13px monospace;display:flex;gap:10px;align-items:center;color:#ffad66}
+.availability i{width:8px;height:8px;border-radius:50%;background:#ff8821;box-shadow:0 0 0 5px #ff842019,0 0 16px #ff831c}
+.reach h2{font-size:clamp(40px,5.4vw,74px);margin:18px 0}
+.reach h2 span{color:var(--fire)}
+.reach p{max-width:45ch;font-size:17px}
+.mailrow{display:flex;gap:8px;margin-top:28px}
+.mailrow a,.mailrow button{padding:14px;border-radius:10px;display:flex;align-items:center;justify-content:center}
+.mailrow a{background:var(--fire);color:#100d0b;user-select:text}
+.mailrow a:hover{background:#ffaf61}
+.mailrow button{border:1px solid #805331;background:#201711;color:#ffab60}
+.mailrow button:hover{border-color:var(--fire)}
+.reach [role=status]{min-height:22px;font-size:13px;color:#ffc89c;padding-top:5px}
+.profile-links{display:grid;gap:12px}
+.profile-links a{display:flex;gap:15px;padding:16px;border:1px solid #38383b;border-radius:14px;background:#19191c;font-size:17px}
+.profile-links span{display:grid;place-items:center;width:46px;height:46px;background:#0e0e10;color:#ff9741;border-radius:11px}
+.profile-links em{display:block;font:13px monospace;color:#bcbcc3;margin-top:3px}
+.profile-links a>svg{margin-left:auto;transition:transform .25s}
+.profile-links a:hover{border-color:#d87627;transform:translateY(-3px)}
+.profile-links a:hover>svg{transform:translate(2px,-2px)}
+#Contact footer{display:flex;align-items:center;justify-content:space-between;color:#bbb;font-size:14px}
+@media(max-width:800px){.reach{grid-template-columns:100%;gap:12px}}
+@media(max-width:440px){.reach{padding:20px 14px}.mailrow a{font-size:13px;padding:10px 6px;overflow-wrap:anywhere}.mailrow button{padding:10px}.mailrow a svg{display:none}}

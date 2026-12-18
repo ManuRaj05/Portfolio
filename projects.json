@@ -1,0 +1,40 @@
+[
+  {
+    "name": "Nexora",
+    "description": "Cloud-native order management application",
+    "bullets": [
+      "Built Nexora, an order management application with a React frontend, Python/FastAPI microservices, and PostgreSQL.",
+      "Configured GitHub Actions to build and publish Docker images for six components, tagged with latest and Git commit SHA.",
+      "Automated Helm image-tag updates in GitHub and configured Argo CD GitOps deployment; provisioned Azure networking and a Linux VM using Terraform and cloud-init.",
+      "Deployed to K3s with Helm and verified self-healing by deleting an API Gateway Pod and confirming its replacement reached 1/1 Running; configured local Prometheus/Grafana and Loki/Alloy components."
+    ],
+    "featured": true,
+    "includeInResume": true,
+    "github": "https://github.com/ManuRaj05/nexora"
+  },
+  {
+    "name": "Personal Finance Tracker",
+    "description": "Full-stack income and expense tracking application",
+    "bullets": [
+      "Built a full-stack finance tracker to manage income, expenses, accounts, and savings using Next.js, a Node.js/Express backend, and MongoDB.",
+      "Created a Jenkins CI/CD pipeline to build versioned frontend/backend Docker images and publish them to Docker Hub.",
+      "Provisioned Azure infrastructure with Terraform; used Ansible for Docker setup, application deployment, dynamic VM IP discovery, and repeatable redeployment.",
+      "Automated Prometheus, Node Exporter, cAdvisor, and Grafana deployment, including Grafana datasource/dashboard provisioning; verified redeployment after recreating Azure infrastructure."
+    ],
+    "featured": false,
+    "includeInResume": true,
+    "github": "https://github.com/ManuRaj05/personal-finance-tracker"
+  },
+  {
+    "name": "To-Do Pro — AWS EC2 Deployment",
+    "description": "React frontend deployment on Amazon Linux 2023",
+    "bullets": [
+      "Built and deployed a React frontend to an AWS EC2 instance running Amazon Linux 2023.",
+      "Configured Nginx to serve production build assets over HTTP.",
+      "Configured SSH access and EC2 security-group rules for remote administration and public web traffic."
+    ],
+    "featured": false,
+    "includeInResume": true,
+    "github": "https://github.com/ManuRaj05/Todo-Pro-Aws"
+  }
+]

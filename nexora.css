@@ -1,0 +1,29 @@
+.nx-status{color:#ffc489;font-size:14px}
+.nx-app{border-top:1px solid #49372a;padding-top:24px}
+.nx-app .blueprint{margin:20px 0;text-align:center;gap:14px}
+.nx-app .blueprint p{margin:auto}
+.nx-app h4{margin-top:20px;font-weight:bold}
+.nx-services{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2%}
+.nx-services>div{display:flex;align-items:center;flex-direction:column;gap:6px;background:#17171a;border:1px solid #60412d;border-radius:10px;padding:14px 0;font-size:clamp(10px,2.3vw,15px);overflow-wrap:anywhere}
+.nx-services .brand{width:30px;height:30px}
+.nx-app .blueprint{grid-template-columns:minmax(0,1fr)}
+
+
+.nexora-map .nx-grid{display:grid;width:100%;grid-template-columns:repeat(4,minmax(0,1fr) 5%) minmax(0,1fr);justify-items:center;align-items:stretch}
+.nx-grid>*:nth-child(odd){grid-column:1}
+.nx-grid>*:nth-child(even),.nx-grid>*:last-child{grid-column:5}
+.nx-grid .wire.across{grid-column:2/5;align-self:center;width:100%}
+.nexora-map .nx-grid .tile{max-width:none}
+@media(max-width:600px){.nexora-map .nx-grid{grid-template-columns:27% 3% 40% 3% 27%}}
+.nx-notes{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:28px}
+.nx-notes>div{padding:18px;background:#18181b;border-radius:12px}
+.nx-notes h4{margin:0;color:#ffa155}
+@media(max-width:700px){.nx-notes{grid-template-columns:1fr}.nx-node{gap:10px}.nx-services>div{font-size:10px}}
+
+.app-map .db-path{width:100%;display:flex;flex-direction:column;align-items:center;min-width:0}
+.app-map .worker-links{display:grid;width:100%;grid-template-columns:2fr 1fr}
+.app-map .worker-links p{align-self:start;margin:16px 10px;font-size:14px;text-align:center}
+.app-map .reverse{transform:rotate(180deg)}
+.app-map .tile{overflow-wrap:anywhere;max-width:164px}
+.app-map .db-path .tile{width:92%;min-height:78px}
+.app-map.arch>.tile{width:70%}

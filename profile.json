@@ -1,0 +1,22 @@
+{
+  "skills": [
+    "CI/CD & Version Control: Git, GitHub, Jenkins, GitHub Actions",
+    "Containers & Orchestration: Docker, Docker Hub, Kubernetes (K3s, kind), Helm",
+    "Cloud & IaC: Microsoft Azure, AWS, Terraform, cloud-init",
+    "Configuration & GitOps: Ansible, Argo CD",
+    "Monitoring & Logging: Prometheus, Grafana, Node Exporter, cAdvisor, Loki, Alloy",
+    "Programming / Apps: Python, FastAPI, React",
+    "Databases: PostgreSQL, MongoDB",
+    "Operating Systems & Scripting: Linux, Bash Scripting, SSH, Networking"
+  ],
+  "certifications": [
+    "GitHub Foundations",
+    "AWS Partner: Accreditation (Technical)",
+    "AWS Partner: Cloud Economics",
+    "AWS DevOps Navigate - Technical"
+  ],
+  "training": [
+    "Training in manual testing and test execution fundamentals.",
+    "Practised/learned Selenium with Java, browser automation with Python Playwright, and API testing with Java Rest Assured."
+  ]
+}

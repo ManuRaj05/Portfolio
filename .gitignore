@@ -1,0 +1,12 @@
+node_modules/
+dist/
+~$*
+
+
+*.docx
+.env*
+*.pem
+
+# Local animation experiments
+/Effects.jsx
+/punch.css
