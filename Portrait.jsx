@@ -72,7 +72,7 @@ export default function Portrait(){
       ctx.fillRect(0,0,w,h)
     }
     ctx.restore()
-    canvas.style.opacity=String(smooth(t/.12)*smooth((video.duration-t)/.4))
+    canvas.style.opacity=String(smooth(t/.12)*smooth((video.duration-t)/.3))
   }
 
   function stop(){
