@@ -105,7 +105,7 @@ export default function Portrait(){
 
   return <>
     <button ref={trigger} className="photo-play" aria-label="Play fire punch animation for Manu Raj U A (flashing effects)"
-      onPointerEnter={hover} onClick={play}>
+      onPointerMove={hover} onClick={play}>
       <img src="./manu.jpg" alt="Manu Raj U A"/>
     </button>
     <dialog ref={dialog} aria-label="Fire punch animation" className="photo-film"

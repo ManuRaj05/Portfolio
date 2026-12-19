@@ -1,3 +1,4 @@
+import Intro from './Intro'
 import Portrait from './Portrait'
 import Contact from './Contact'
 import Credentials,{CertificateLink} from './Credentials'
@@ -84,4 +85,4 @@ function App(){
  <Contact email={email} number={bots.length?6:5}/>
  </main></>
 }
-createRoot(document.getElementById('root')).render(<App/>)
+createRoot(document.getElementById('root')).render(<><App/><Intro/></>)
